@@ -27,7 +27,7 @@ You will need to have [Rust and Cargo](https://rustup.rs/) installed on your Win
 
 1. Clone this repository:
 ```bash
-git clone [https://github.com/YOUR-USERNAME/net-graph.git](https://github.com/YOUR-USERNAME/net-graph.git)
+git clone https://github.com/lolololaes256/net-graph.git
 cd net-graph
 ```
 
